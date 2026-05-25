@@ -20,7 +20,7 @@ function FounderPage() {
             </Reveal>
             <Reveal delay={2}>
               <div className="fp-portrait">
-                <img src="images/kush-founder.png" alt="Kush Gupta" />
+                <img src="images/kush-founder.jpeg" alt="Kush Gupta" />
               </div>
             </Reveal>
           </div>
