@@ -60,14 +60,14 @@ function FounderPage() {
               <p className="fp-p">Students are the group that can least afford to waste ₹15-20 lakhs + 5 years of their precious time. Kush was one of them. He watched classmates take on debt, pay consultants, and still not get PR.</p>
               <p className="fp-p">So he built the program he wished he'd had - structured for the TEF Canada exam specifically, not for ordering coffee in Paris. Every lesson is mapped to a CLB level. Every mock test is scored and fed back.</p>
               <p className="fp-p">The assessment is free. The plan is transparent. The application is filed by you, directly - no markup, no middleman, no mystery fees.</p>
-              <div className="fp-press">
-                <div className="fp-press-label">In the press</div>
+              {/* <div className="fp-press"> */}
+                {/* <div className="fp-press-label">In the press</div>
                 <ul>
                   <li>YourStory — "Bootstrapped founder…"</li>
                   <li>Inc42 — "Language-first immigration…"</li>
                   <li>The Ken — "The anti-consultant playbook"</li>
                 </ul>
-              </div>
+              </div> */}
             </Reveal>
           </div>
         </div>
